@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "title": "示例｜第一篇投资笔记",
+      "date": "2026-08-03",
+      "category": "investing",
+      "url": "/posts/investing/2026-08-03-example.html",
+      "excerpt": "这是一篇示例文章，用来展示投资栏目的排版与结构。",
+      "example": true
+    },
+    {
+      "title": "示例｜一篇读书笔记",
+      "date": "2026-08-03",
+      "category": "reading",
+      "url": "/posts/reading/2026-08-03-example.html",
+      "excerpt": "这是一篇示例文章，用来展示阅读栏目的排版与结构。",
+      "example": true
+    },
+    {
+      "title": "示例｜一篇生活记录",
+      "date": "2026-08-03",
+      "category": "life",
+      "url": "/posts/life/2026-08-03-example.html",
+      "excerpt": "这是一篇示例文章，用来展示生活栏目的排版与结构。",
+      "example": true
+    }
+  ]
+}
